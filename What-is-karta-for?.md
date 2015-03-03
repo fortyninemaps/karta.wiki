@@ -16,4 +16,4 @@ Karta's primary purpose is to provide types for managing and manipulating data. 
 
 Furthermore, Karta's Pythonic interface behaves the way that just makes sense to me. Iterating through a `Line` return `Point` vertices. Testing geometries for intersections returns a `Multipoint`, and a profile can be extracted by rasters along a `Line`.
 
-Karta primitives are suitable for use in other packages (e.g. [narwhal](https://github.com/njwilson23/narwhal), which uses Karta for geographical analysis).
+Karta types are suitable for use in other packages (e.g. [narwhal](https://www.ironicmtn.com/narwhal.html), which uses Karta for geographical analysis).
