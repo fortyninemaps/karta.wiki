@@ -1,3 +1,6 @@
 Welcome to the karta wiki!
 
-[[Tutorial]]
+[[What is Karta for?|What-is-karta-for?]]
+
+[[Vector tutorial|Tutorial]]
+
