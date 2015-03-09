@@ -4,7 +4,7 @@ First, there following are things that Karta is not for:
 
 **Karta is not for creating maps**
 
-Karta can certainly be used to manage and process the data used in a map, but for actually drawing a map, see [Cartopy](https://github.com/SciTools/cartopy) or [GMT](http://gmt.soest.hawaii.edu/).
+Karta can certainly be used to manage and process the data used in a map, but for actually drawing a map, software like [Cartopy](https://github.com/SciTools/cartopy) or [GMT](http://gmt.soest.hawaii.edu/) handles more (such as graticules and basemaps).
 
 **Karta is not for high performance computational geometry**
 
